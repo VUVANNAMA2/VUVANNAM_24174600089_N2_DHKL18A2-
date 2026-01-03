@@ -1,0 +1,9 @@
+country,beer_servings,spirit_servings,wine_servings,total_litres_of_pure_alcohol,continent
+Vietnam,100,50,5,5.0,AS
+USA,249,158,84,8.7,NA
+France,127,151,370,12.4,EU
+Germany,346,117,175,11.3,EU
+Japan,77,202,16,7.0,AS
+South Africa,225,76,81,8.2,AF
+Brazil,245,145,16,7.2,SA
+Nigeria,31,2,1,9.1,AF

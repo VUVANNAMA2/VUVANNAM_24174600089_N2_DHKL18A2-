@@ -1,0 +1,14 @@
+<students>
+    <student id="SV01">
+        <name>Nguyễn Văn A</name>
+        <birthyear>2002</birthyear>
+        <class>CNTT1</class>
+        <gender>Nam</gender>
+    </student>
+    <student id="SV02">
+        <name>Trần Thị B</name>
+        <birthyear>2003</birthyear>
+        <class>CNTT2</class>
+        <gender>Nữ</gender>
+    </student>
+</students>
